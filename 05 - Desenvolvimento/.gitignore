@@ -1,0 +1,23 @@
+# Global
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+instance/*.sqlite
+instance/*.db
+backend/instance/*.sqlite*
+
+# Node
+node_modules/
+dist/
+coverage/

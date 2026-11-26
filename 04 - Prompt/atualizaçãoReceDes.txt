@@ -1,0 +1,186 @@
+Quero atualizar completamente o layout das telas de Receitas e Despesas, utilizando a imagem de referência enviada como modelo visual e estrutural.
+
+O objetivo é aproximar o design dessas telas de um sistema financeiro administrativo profissional, com filtros organizados, melhor aproveitamento do espaço e uma interface mais intuitiva.
+
+1. Barra superior de ações
+
+Reorganize a parte superior das telas seguindo a referência:
+
+Lado esquerdo:
+
+Botão principal "Adicionar", para cadastrar uma nova receita ou despesa.
+
+Botões de ações adicionais que já existem no sistema, preservando suas funcionalidades.
+
+Organize os botões horizontalmente, com espaçamento adequado.
+
+Lado direito:
+
+Mantenha o seletor de período, exibindo o mês e o ano selecionados (exemplo: Novembro de 2026).
+
+Ao lado do seletor de período, adicione um botão quadrado com ícone de lupa.
+
+2. Pesquisa avançada (botão de lupa)
+
+Este é um dos principais elementos da atualização.
+
+O botão de lupa deverá controlar a exibição de um painel de pesquisa avançada, seguindo exatamente o comportamento visual da imagem de referência.
+
+Funcionamento:
+
+Inicialmente, o painel de pesquisa avançada deverá permanecer oculto.
+
+Ao clicar na lupa, o painel deverá aparecer logo abaixo da barra superior de ações.
+
+Ao clicar novamente na lupa, o painel deverá ser ocultado.
+
+A abertura e o fechamento devem acontecer sem redirecionamento ou criação de uma nova página.
+
+Utilize uma transição visual suave para abrir e fechar o painel.
+
+3. Estrutura do painel de pesquisa avançada
+
+Crie um painel com fundo branco, bordas discretas, cantos arredondados e espaçamento interno organizado.
+
+Distribua os filtros em uma grade responsiva.
+
+Filtros para Receitas:
+
+Categoria.
+
+Origem.
+
+Descrição.
+
+Conta.
+
+Situacão.
+
+Período inicial e final (data).
+
+Valor mínimo e máximo.
+
+
+Filtros para Despesas:
+
+Categoria.
+
+Subcategoria
+
+Descrição.
+
+Conta.
+
+Situacão.
+
+Período inicial e final (data).
+
+Valor mínimo e máximo.
+
+Forma de pagamento
+
+Outros filtros que já existam no sistema e sejam pertinentes às despesas.
+
+Os campos devem ser distribuídos de maneira equilibrada, evitando espaços vazios desnecessários e mantendo alinhamento entre os elementos.
+
+4. Botões de pesquisa
+
+Na parte inferior esquerda do painel, adicione:
+
+Buscar: aplica os filtros selecionados e atualiza os resultados.
+
+Limpar: limpa os filtros avançados e retorna aos valores padrão.
+
+O botão Buscar deverá executar a pesquisa sem recarregar a página.
+
+O botão Limpar deverá remover somente os filtros avançados, respeitando o funcionamento do seletor principal de período, quando aplicável.
+
+5. Cards de indicadores financeiros
+
+Abaixo do painel de pesquisa avançada, mantenha os cards de indicadores financeiros, seguindo o estilo da referência.
+
+Para Receitas, apresente indicadores relacionados a:
+
+Total de receitas do período.
+
+Receitas recebidas.
+
+Receitas pendentes.
+
+Receitas vencidas.
+
+Outros indicadores relevantes já existentes.
+
+Para Despesas, apresente:
+
+Total de despesas do período.
+
+Despesas pagas.
+
+Despesas pendentes.
+
+Despesas vencidas.
+
+Outros indicadores relevantes já existentes.
+
+Os cards devem apresentar:
+
+Ícone representativo.
+
+Título do indicador.
+
+Valor financeiro em destaque.
+
+Percentual ou informação complementar, quando aplicável.
+
+Cores discretas e coerentes com a situação financeira.
+
+6. Comportamento e integração
+
+O seletor de período deverá continuar funcionando com as opções Hoje, Esta semana, Este mês e Todo o período.
+
+A seleção do período deverá atualizar os lançamentos e indicadores automaticamente.
+
+A pesquisa avançada deverá funcionar em conjunto com o período selecionado.
+
+Os filtros deverão ser aplicados corretamente tanto na listagem quanto nos indicadores.
+
+Não crie funcionalidades fictícias ou botões sem ação.
+
+Preserve todas as funcionalidades existentes de cadastro, edição, exclusão, visualização e gerenciamento dos lançamentos.
+
+7. Responsividade e identidade visual
+
+Utilize a imagem enviada como referência principal de design.
+
+Preserve a identidade visual do Valora.
+
+Utilize uma interface limpa, moderna e profissional.
+
+Mantenha bordas suaves, sombras discretas e boa hierarquia visual.
+
+Garanta que o painel de pesquisa se adapte a diferentes resoluções.
+
+Em telas menores, reorganize os filtros em menos colunas, evitando sobreposição ou quebra dos componentes.
+
+8. Requisitos de implementação
+
+Antes de implementar, analise a estrutura atual do projeto e identifique os componentes responsáveis pelas telas de Receitas e Despesas.
+
+Sempre que possível:
+
+Reutilize componentes compartilhados.
+
+Evite duplicação de código.
+
+Mantenha a lógica de filtros organizada e independente da apresentação visual.
+
+Preserve a integração com o backend e o banco de dados.
+
+Não altere regras de negócio existentes.
+
+Resultado esperado: as telas de Receitas e Despesas deverão apresentar uma estrutura visual semelhante à imagem de referência, com uma barra superior de ações, seletor de período, botão de lupa para abrir e fechar a pesquisa avançada, painel de filtros e cards de indicadores financeiros.
+
+A pesquisa avançada deverá funcionar como um painel expansível dentro da própria tela, e não como uma página ou janela separada.
+
+Atualize o sistema para atualizar as funcionalidades, se adequando as novas funcoes e opções que apareceram na pesquisa avancada

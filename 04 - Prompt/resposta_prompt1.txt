@@ -1,0 +1,164 @@
+# Etapa 1 — Descoberta e definição do problema (OrganizaFácil)
+
+## Objetivo
+
+Encontrar uma necessidade real, delimitar o público e estabelecer um objetivo viável.
+
+- **Visão do produto:** uma aplicação que ajude pessoas a organizar suas finanças pessoais de forma simples, registrando receitas e despesas, acompanhando o orçamento mensal e enxergando sua situação financeira.
+- **Objetivo geral:** desenvolver um sistema que permita registrar, monitorar e analisar movimentações financeiras, melhorando a gestão do próprio dinheiro.
+- **Objetivos de aprendizagem da equipe:** levantar e analisar requisitos, modelar sistemas, desenvolver e testar uma aplicação, usar Git de forma colaborativa, trabalhar com entregas incrementais e validar requisitos com usuários.
+
+## Passo a passo
+
+### 1. Brainstorming e escuta de usuários
+- Fazer de 5 a 10 entrevistas exploratórias (meta inicial, sem presumir que representem toda a população).
+- Aplicar um questionário para ampliar a coleta.
+- Analisar aplicativos financeiros existentes.
+- Pergunta-modelo para entrevista: *"Como você costuma controlar seu dinheiro durante o mês?"*
+
+**Hipóteses a validar** (nada abaixo está confirmado):
+
+| ID | Hipótese | Como validar |
+|---|---|---|
+| H1 | Pessoas têm dificuldade para acompanhar suas despesas mensais | Entrevistas e questionários |
+| H2 | Algumas pessoas não sabem quanto gastam por mês | Entrevistas |
+| H3 | Uma ferramenta simples facilita a organização financeira | Testes de usabilidade |
+| H4 | Usuários preferem ver gastos em gráficos | Pesquisa de preferência |
+| H5 | O registro manual pode ser uma barreira ao uso contínuo | Entrevistas e teste de protótipo |
+| H6 | Categorizar despesas ajuda a entender os gastos | Teste com usuários |
+| H7 | Acompanhar limites de gastos é importante | Questionários e entrevistas |
+
+### 2. Descrever o processo atual e suas dificuldades (antes da solução)
+Perguntas que a equipe precisa investigar:
+- **Problema:** como as pessoas organizam as finanças hoje (planilhas, apps, anotações)? Quais as maiores dificuldades? Que informações são difíceis de acompanhar?
+- **Solução:** aceitariam registrar despesas manualmente? Quais funções seriam úteis? Um dashboard ajudaria? O que deve aparecer na tela inicial?
+- **Adoção:** o que levaria a usar diariamente? O que levaria a abandonar? Há preocupação com privacidade? Preferem web ou mobile?
+
+Dificuldades *potenciais* a investigar: falta de controle de receitas e despesas, gastos recorrentes, ausência de planejamento mensal, dificuldade de saber para onde o dinheiro vai, falta de ferramentas simples.
+
+### 3. Escolher o MVP
+O menor conjunto de funções que resolve a dor principal.
+
+**Dentro do escopo (prioridade alta):** cadastro e login, receitas, despesas, categorias, dashboard (saldo, receitas, despesas), histórico, filtro por período e orçamento mensal.
+
+**Fora do escopo na 1ª versão:** integração bancária, Open Finance, IA para recomendações, investimentos, pagamentos e transferências, controle empresarial, cartões, consultoria automatizada.
+
+**Restrições:** cinco integrantes, prazo acadêmico, recursos limitados, tecnologias acessíveis, proteção dos dados (LGPD) e primeira versão demonstrável.
+
+### 4. Definir escopo, responsabilidades, marcos e critérios de sucesso
+
+**Cronograma incremental (12 semanas, adaptável):**
+
+| Semanas | Etapa | Entrega |
+|---|---|---|
+| 1–2 | Descoberta e requisitos | Documento de requisitos |
+| 3–4 | Modelagem e prototipação | Protótipo validado |
+| 5–6 | Incremento 1: cadastro, login, receitas, despesas, banco de dados | Movimentações financeiras |
+| 7–8 | Incremento 2: categorias, saldo, histórico, filtros | Controle financeiro funcional |
+| 9–10 | Incremento 3: dashboard, gráficos, orçamento mensal | MVP completo |
+| 11–12 | Testes, correções, documentação e apresentação | Produto final |
+
+**Responsabilidades** (todos participam de requisitos, revisão de código e validação):
+1. Análise de negócios e requisitos: pesquisa, histórias de usuário, documentação
+2. Design e UX: protótipos, identidade visual, testes de usabilidade
+3. Frontend: telas, navegação, formulários, dashboard
+4. Backend: regras de negócio, autenticação, APIs
+5. Banco de dados e qualidade: modelagem, testes, integração, documentação técnica
+
+**Critérios de sucesso** (metas sugeridas, não resultados alcançados; a equipe define o nº de participantes e registra os resultados reais):
+
+| Indicador de produto | Meta |
+|---|---|
+| Cadastram uma despesa sem ajuda | ≥ 80% |
+| Consultam o saldo | ≥ 90% |
+| Identificam suas principais categorias de gasto | ≥ 80% |
+| Satisfação nos testes | ≥ 4/5 |
+| Funcionalidades essenciais implementadas | 100% |
+
+| Indicador técnico | Critério |
+|---|---|
+| Cadastro de movimentações | Funcional |
+| Cálculo do saldo | Valores corretos |
+| Filtros | Resultados corretos por período |
+| Autenticação | Acesso protegido |
+| Persistência | Dados mantidos após novo acesso |
+| Responsividade | Utilizável em diferentes telas |
+| Testes | Casos críticos aprovados |
+
+**Requisitos iniciais** (para a etapa seguinte):
+- **RF01–RF11:** cadastro e autenticação de usuários; registrar, editar e excluir receitas e despesas; categorizar; calcular saldo; histórico; filtro por período; gráficos; limites de gastos.
+- **RNF01–RNF06:** interface intuitiva, proteção de dados, responsividade, consistência dos resultados, integridade dos dados, boa disponibilidade na demonstração.
+
+**Arquitetura sugerida** (não definitiva): React, Node.js, PostgreSQL, Figma, Git/GitHub, Trello ou GitHub Projects, Jest.
+
+**Principais riscos:**
+
+| Risco | Impacto | Ação preventiva |
+|---|---|---|
+| Escopo muito amplo | Alto | Priorizar o MVP |
+| Pouca participação de usuários | Médio | Planejar validações desde o início |
+| Dificuldade de integração | Alto | Definir contratos frontend/backend |
+| Atrasos | Alto | Entregas quinzenais |
+| Problemas com dados financeiros | Alto | Validações e testes |
+| Baixa usabilidade | Médio | Testar protótipos cedo |
+
+## Prompt / skill de IA
+
+```
+Atue como analista de negócios e professor de engenharia de software. Somos cinco alunos e queremos desenvolver uma solução para [segmento]. O problema observado é [problema], afetando [público]. Ajude a elaborar visão do produto, objetivo, limites do escopo, hipóteses a validar, critérios de sucesso e cronograma incremental. Não invente entrevistas ou fatos; identifique dúvidas para a equipe investigar.
+```
+
+## Como validar
+
+- Confirmar com **pelo menos um potencial usuário** que o problema descrito existe.
+- Verificar se o objetivo é **específico e demonstrável** (ex.: "o usuário cadastra uma despesa e consulta o saldo sem ajuda").
+- Antes de avançar, a equipe deve responder: qual o público-alvo prioritário (estudantes, trabalhadores, famílias)? Qual a principal dificuldade? Qual função a resolve mais diretamente? Como comprovar que ajuda? Qual o prazo real da disciplina?
+
+## Erros a evitar
+
+- Começar pelo código, pelo dashboard ou pela escolha de tecnologia.
+- Escolher um problema grande demais (escopo amplo).
+- Presumir necessidades sem ouvir usuários.
+- Tratar hipóteses, metas e tecnologias sugeridas como fatos ou decisões fechadas.
+
+## Entrega / evidência
+
+**Documento de visão** contendo: problema, público-alvo, objetivo, escopo do MVP (dentro e fora), hipóteses, critérios de sucesso e cronograma. Anexar a evidência da validação com pelo menos um usuário.
+
+**Resumo executivo (versão curta para o documento):**
+> **Problema:** dificuldade de organizar e acompanhar as finanças pessoais, o que pode comprometer o planejamento e a compreensão dos gastos. **Solução:** aplicação para registrar receitas e despesas, categorizar, acompanhar saldo e visualizar relatórios. **Público inicial:** pessoas que querem melhorar o controle de receitas e despesas (a refinar com a pesquisa). **MVP:** usuários, receitas, despesas, categorias, histórico, saldo, dashboard e limites de gastos. **Metodologia:** desenvolvimento incremental. **Resultado esperado:** aplicação funcional, testada e documentada.
+
+**Prioridade:** problema validado → requisitos → protótipo → MVP → testes.
+
+---
+
+⚠️ **Pontos para ajustar antes de entregar:**
+- O documento usa **dois nomes**: "OrganizaFácil" e "Finatx - Gestão Financeira com IA". Escolham um.
+- "Com IA" no nome conflita com o escopo, que deixa **IA para recomendações fora** da primeira versão.
+- O público-alvo ainda está genérico ("pessoas em geral"); a pesquisa deve refiná-lo.
+
+Se quiser, posso transformar isso em um documento editável (ou Word/PDF) para a entrega.
+
+-----------------------------------------------------------
+
+Proposta de Projeto — Sistema de Organização Financeira Pessoal
+
+Problema: A dificuldade de organizar e acompanhar as finanças pessoais, que pode comprometer o planejamento e a compreensão dos gastos individuais.
+
+Solução proposta: Desenvolver uma aplicação digital para auxiliar no controle financeiro pessoal, permitindo registrar receitas e despesas, categorizar movimentações, acompanhar saldos e visualizar relatórios.
+
+Objetivo geral: Desenvolver um sistema simples e acessível que facilite o acompanhamento das movimentações financeiras e contribua para uma melhor organização do orçamento pessoal.
+
+Público-alvo inicial: Pessoas que desejam melhorar o controle das próprias receitas e despesas. Esse público deverá ser refinado por meio de pesquisa exploratória.
+
+Escopo do MVP: Cadastro de usuários, receitas, despesas, categorias, histórico financeiro, cálculo de saldo, dashboard e definição de limites de gastos.
+
+Fora do escopo inicial: Integrações bancárias, Open Finance, pagamentos, investimentos e recomendações financeiras com inteligência artificial.
+
+Metodologia: Desenvolvimento incremental, com etapas de descoberta, levantamento de requisitos, prototipação, implementação, testes e validação.
+
+Critérios de sucesso: Entrega das funcionalidades essenciais, consistência dos cálculos financeiros e validação da usabilidade com potenciais usuários.
+
+Equipe: Cinco estudantes, com responsabilidades distribuídas entre análise de requisitos, design, frontend, backend, banco de dados e qualidade.
+
+Resultado esperado: Uma aplicação funcional, testada e documentada, capaz de demonstrar como a tecnologia pode auxiliar na organização financeira pessoal.

@@ -1,0 +1,110 @@
+{
+  "projectType": "webapp",
+  "setup": [
+    {
+      "command": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-c",
+        "from pathlib import Path; p=Path(r'C:\\Users\\lucas\\AppData\\Local\\Temp\\valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036'); p.mkdir(parents=True, exist_ok=True); [(p/f).unlink() for f in ('valora.sqlite3', 'valora.sqlite3-wal', 'valora.sqlite3-shm') if (p/f).exists()]"
+      ],
+      "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend"
+    },
+    {
+      "command": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "flask",
+        "--app",
+        "run.py",
+        "db-upgrade"
+      ],
+      "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend",
+      "env": {
+        "DATABASE_URL": "sqlite:///C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/valora.sqlite3",
+        "BACKUP_DIR": "C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/backups",
+        "VALORA_ENV": "development"
+      },
+      "timeoutSeconds": 120
+    }
+  ],
+  "assertions": [
+    {
+      "name": "frontend-build",
+      "kind": "process",
+      "command": "npm.cmd",
+      "args": [
+        "run",
+        "build"
+      ],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "tests-pass",
+      "kind": "process",
+      "command": "npm.cmd",
+      "args": [
+        "test"
+      ],
+      "verificationMethod": "test-results",
+      "expected": "0",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "dashboard-backend-tests",
+      "kind": "process",
+      "command": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_dashboard.py"
+      ],
+      "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend",
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "frontend-home-200",
+      "kind": "http-probe",
+      "startCommand": "npm.cmd",
+      "startArgs": [
+        "run",
+        "dev",
+        "--",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "5174",
+        "--strictPort"
+      ],
+      "url": "http://127.0.0.1:5174/",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "backend-health-200",
+      "kind": "http-probe",
+      "startCommand": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+      "startArgs": [
+        "-c",
+        "from run import app; app.run(host='127.0.0.1', port=5001, debug=False)"
+      ],
+      "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend",
+      "env": {
+        "DATABASE_URL": "sqlite:///C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/valora.sqlite3",
+        "BACKUP_DIR": "C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/backups",
+        "CORS_ORIGINS": "http://127.0.0.1:5174",
+        "FRONTEND_BASE_URL": "http://127.0.0.1:5174",
+        "VALORA_ENV": "development"
+      },
+      "url": "http://127.0.0.1:5001/api/health",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 60
+    }
+  ]
+}

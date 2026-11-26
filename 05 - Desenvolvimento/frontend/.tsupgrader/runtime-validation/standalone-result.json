@@ -1,0 +1,190 @@
+{
+  "planHash": "d0dcbe420471e5186869992e3a914cf9c05399bf7b81bad9b26645eca77b3db1",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-11-26T17:40:27.4976584Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 3085,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "frontend-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E valora-frontend@0.1.0 build\r\n\u003E vite build\r\n\r\n\u001B[36mvite v7.3.8 \u001B[32mbuilding client environment for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 675 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[32mindex.html                 \u001B[39m\u001B[1m\u001B[2m  0.53 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.32 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[35massets/index-C-f-yV83.css  \u001B[39m\u001B[1m\u001B[2m 84.93 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  13.41 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/index-Bl7afDcZ.js   \u001B[39m\u001B[1m\u001B[2m402.60 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 110.09 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/charts-DJ28BazD.js  \u001B[39m\u001B[1m\u001B[2m487.00 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 138.88 kB\u001B[22m\r\n\u001B[32m\u2713 built in 4.49s\u001B[39m\r\n",
+        "durationMs": 6539
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E valora-frontend@0.1.0 test\r\n\u003E vitest run\r\n\r\n\r\n RUN  v4.1.12 C:/Users/lucas/valora/05 - Desenvolvimento/frontend\r\n\r\n\r\n Test Files  15 passed (15)\r\n      Tests  46 passed (46)\r\n   Start at  14:40:19\r\n   Duration  1.87s (transform 1.16s, setup 0ms, import 3.01s, tests 378ms, environment 2ms)\r\n\r\n",
+        "durationMs": 3597,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 46,
+          "testsPassed": 46,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "dashboard-backend-tests",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "....                                                                     [100%]\r\n4 passed in 1.00s\r\n",
+        "durationMs": 2744
+      },
+      {
+        "name": "frontend-home-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\r\n\u003Chtml lang=\u0022pt-BR\u0022\u003E\r\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\r\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\r\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\r\n    \u003Cmeta name=\u0022theme-color\u0022 content=\u0022#2585ed\u0022 /\u003E\r\n    \u003Ctitle\u003EValora\u003C/title\u003E\r\n  \u003C/head\u003E\r\n  \u003Cbody\u003E\r\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\r\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/main.jsx\u0022\u003E\u003C/script\u003E\r\n  \u003C/body\u003E\r\n\u003C/html\u003E\r\n\n--- server output ---\n\r\n\u003E valora-frontend@0.1.0 dev\r\n\u003E vite --host 127.0.0.1 --port 5174 --strictPort\r\n\r\n\r\n  \u001B[32m\u001B[1mVITE\u001B[22m v7.3.8\u001B[39m  \u001B[2mready in \u001B[0m\u001B[1m861\u001B[22m\u001B[2m\u001B[0m ms\u001B[22m\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m5174\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 1913
+      },
+      {
+        "name": "backend-health-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n{\u0022service\u0022:\u0022valora-api\u0022,\u0022status\u0022:\u0022ok\u0022}\n\n--- server output ---\n * Serving Flask app \u0027app\u0027\r\n * Debug mode: off\r\nWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.\r\n * Running on http://127.0.0.1:5001\r\nPress CTRL\u002BC to quit\r\n127.0.0.1 - - [26/Nov/2026 14:40:27] \u0022GET /api/health HTTP/1.1\u0022 200 -\r\n",
+        "durationMs": 1552
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-c",
+          "from pathlib import Path; p=Path(r\u0027C:\\Users\\lucas\\AppData\\Local\\Temp\\valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036\u0027); p.mkdir(parents=True, exist_ok=True); [(p/f).unlink() for f in (\u0027valora.sqlite3\u0027, \u0027valora.sqlite3-wal\u0027, \u0027valora.sqlite3-shm\u0027) if (p/f).exists()]"
+        ],
+        "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "setup[1]",
+        "resolvedExecutable": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-m",
+          "flask",
+          "--app",
+          "run.py",
+          "db-upgrade"
+        ],
+        "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend",
+        "env": {
+          "DATABASE_URL": "sqlite:///C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/valora.sqlite3",
+          "BACKUP_DIR": "C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/backups",
+          "VALORA_ENV": "development"
+        },
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "frontend-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "dashboard-backend-tests",
+        "resolvedExecutable": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-m",
+          "pytest",
+          "-q",
+          "tests/test_dashboard.py"
+        ],
+        "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "frontend-home-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "5174",
+          "--strictPort"
+        ],
+        "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "backend-health-200",
+        "resolvedExecutable": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-c",
+          "from run import app; app.run(host=\u0027127.0.0.1\u0027, port=5001, debug=False)"
+        ],
+        "cwd": "C:\\Users\\lucas\\valora\\05 - Desenvolvimento\\backend",
+        "env": {
+          "DATABASE_URL": "sqlite:///C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/valora.sqlite3",
+          "BACKUP_DIR": "C:/Users/lucas/AppData/Local/Temp/valora-validation-cdaaab35-dca3-40e2-9058-e1a40f070036/backups",
+          "CORS_ORIGINS": "http://127.0.0.1:5174",
+          "FRONTEND_BASE_URL": "http://127.0.0.1:5174",
+          "VALORA_ENV": "development"
+        },
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
