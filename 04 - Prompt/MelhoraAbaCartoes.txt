@@ -1,0 +1,150 @@
+# Prompt: Redesign da Aba Cartões — Valora
+Quero aprimorar a experiência visual e funcional da aba **Cartões**, corrigindo problemas de alinhamento, reorganizando os componentes existentes e desenvolvendo uma tela exclusiva para o gerenciamento de faturas de cartão de crédito.
+
+Utilize a imagem de referência anexada como base estrutural para a nova tela de Faturas do Cartão, mas adapte todos os elementos ao Design System já estabelecido no Valora. Não quero uma cópia visual da imagem, mas uma implementação que aproveite sua organização e funcionalidades, mantendo a identidade visual do sistema.
+
+## 1. Aprimoramento do Design System da aba Cartões
+Faça uma revisão completa da interface atual da aba Cartões.
+
+Identifique e corrija:
+
+- Opções, botões e elementos com alinhamentos inconsistentes.
+- Espaçamentos irregulares entre componentes.
+- Diferenças desnecessárias de altura, largura e posicionamento dos elementos.
+- Problemas de hierarquia visual.
+- Componentes que não seguem o padrão visual das demais telas do Valora.
+- Problemas de responsividade e distribuição dos elementos.
+**Diretrizes visuais:**
+
+- Padronize alturas, espaçamentos, margens e alinhamentos.
+- Utilize os mesmos padrões de tipografia, cores, bordas, sombras e arredondamentos do Valora.
+- Organize as informações de maneira mais intuitiva.
+- Evite excesso de elementos visuais e informações desnecessárias.
+- Mantenha uma aparência profissional, moderna e consistente.
+Não altere funcionalidades existentes que estejam funcionando corretamente, exceto quando necessário para atender às melhorias solicitadas.
+
+## 2. Remoção de funcionalidade
+Remova completamente a opção **"Compromissos futuros em parcelas"** da aba Cartões.
+
+Isso inclui:
+
+- Remover o item da interface.
+- Remover seus componentes visuais e elementos relacionados.
+- Eliminar referências desnecessárias à funcionalidade.
+- Ajustar o espaço anteriormente ocupado para evitar lacunas ou desalinhamentos.
+Não deixe botões, menus ou espaços vazios relacionados a essa opção.
+
+Preserve os registros financeiros e demais funcionalidades que não estejam relacionados à remoção solicitada.
+
+## 3. Criação de uma aba exclusiva dentro da página de cartoes: Faturas do Cartão
+Desenvolva uma tela personalizada para a opção **"Faturas do Cartão"**, substituindo qualquer apresentação genérica ou improvisada por uma interface própria e completa.
+
+Utilize a imagem anexada como referência para:
+
+- Organização das informações.
+- Distribuição dos componentes.
+- Apresentação das faturas.
+- Hierarquia dos valores financeiros.
+- Navegação entre períodos.
+- Identificação das faturas e seus respectivos status.
+Entretanto, todos os componentes devem respeitar o Design System do Valora.
+
+### 3.1. Cabeçalho da tela
+Crie um cabeçalho organizado contendo:
+
+- Título "Faturas do Cartão".
+- Identificação do cartão selecionado.
+- Possibilidade de alternar entre cartões cadastrados, caso existam vários.
+- Informações relevantes sobre a fatura atual.
+
+### 3.2. Indicadores financeiros
+Apresente cards com informações relevantes da fatura, como:
+
+- **Valor da fatura:** valor total acumulado no período.
+- **Valor pago:** quanto já foi quitado.
+- **Valor restante:** quanto ainda falta pagar.
+- **Limite disponível:** limite restante do cartão, quando aplicável.
+- **Data de vencimento:** data limite para pagamento.
+Utilize indicadores visuais discretos para diferenciar situações como fatura aberta, fechada, paga e vencida.
+
+### 3.3. Navegação entre faturas
+Implemente uma navegação intuitiva entre os períodos das faturas.
+
+O usuário deverá conseguir consultar:
+
+- Fatura atual.
+- Faturas anteriores.
+- Próximas faturas, quando houver lançamentos futuros.
+- Histórico de pagamentos.
+A navegação deverá atualizar as informações da tela conforme o período selecionado.
+
+### 3.4. Detalhamento da fatura
+Crie uma seção para apresentar os lançamentos que compõem a fatura selecionada.
+
+Cada lançamento deverá apresentar, conforme os dados disponíveis:
+
+- Descrição da compra.
+- Categoria.
+- Data da transação.
+- Valor.
+- Identificação de parcela, quando aplicável.
+Organize os lançamentos em uma listagem ou tabela limpa, com boa legibilidade e alinhamento.
+
+### 3.5. Ações da fatura
+Disponibilize as ações pertinentes ao gerenciamento da fatura, respeitando as funcionalidades existentes no projeto, como:
+
+- Visualizar detalhes.
+- Registrar pagamento.
+- Consultar pagamentos realizados.
+- Visualizar compras e parcelas vinculadas à fatura.
+Não implemente botões meramente decorativos. Toda ação apresentada deverá possuir comportamento funcional.
+
+## 4. Regras de negócio e integração
+A nova tela deverá utilizar os dados reais já existentes no sistema.
+
+Garanta que:
+
+- As compras realizadas no cartão sejam corretamente vinculadas às respectivas faturas.
+- O valor total da fatura corresponda à soma dos lançamentos que a compõem.
+- Os pagamentos realizados atualizem os valores pagos e restantes.
+- O limite disponível seja calculado de acordo com as regras atuais do gerenciamento de cartões.
+- As compras parceladas sejam consideradas corretamente nas faturas correspondentes.
+- A alteração de uma fatura não provoque inconsistências nos lançamentos ou no saldo do cartão.
+- Os status das faturas sejam apresentados de acordo com sua situação real.
+Não crie dados fictícios para preencher indicadores ou tabelas.
+
+## 5. Responsividade e experiência do usuário
+A nova interface deverá:
+
+- Funcionar adequadamente em diferentes resoluções.
+- Manter alinhamento entre cards, tabelas, botões e filtros.
+- Evitar sobreposição de componentes.
+- Apresentar boa hierarquia visual.
+- Utilizar transições discretas quando contribuírem para a experiência.
+- Manter consistência com as demais telas financeiras do Valora.
+
+## 6. Diretrizes de implementação
+Antes de iniciar:
+
+1. Analise a estrutura atual da aba Cartões.
+2. Identifique os componentes responsáveis pelo gerenciamento dos cartões e das faturas.
+3. Analise o funcionamento atual das regras de negócio.
+4. Examine a imagem de referência anexada.
+5. Identifique os componentes reutilizáveis do Design System do Valora.
+Durante a implementação:
+
+- Reutilize componentes existentes sempre que possível.
+- Evite duplicação de código.
+- Separe adequadamente a lógica de negócio da apresentação visual.
+- Preserve a integração com o backend e o banco de dados.
+- Não modifique funcionalidades que não fazem parte desta solicitação.
+- Mantenha a consistência visual com Dashboard, Receitas e Despesas.
+
+## 7. Resultado esperado
+Ao finalizar, quero uma aba Cartões visualmente mais organizada, com todos os elementos alinhados e padronizados, sem a opção "Compromissos futuros em parcelas" e com uma tela exclusiva e personalizada para **Faturas do Cartão**.
+
+A nova tela deverá apresentar uma experiência de gerenciamento financeiro profissional, intuitiva e integrada ao restante do Valora.
+
+**Prioridade:** qualidade visual, consistência do Design System, funcionamento correto das regras financeiras e integração com os dados reais do sistema.
+
+Não faça apenas alterações superficiais de CSS. Revise a estrutura dos componentes e implemente uma solução visual e funcionalmente consistente.

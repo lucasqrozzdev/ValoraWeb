@@ -1,0 +1,30 @@
+
+# Dependências
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Configurações privadas
+.env
+.env.*
+!.env.example
+
+# Banco de dados e backups
+*.sqlite
+*.sqlite3
+*.db
+instance/
+backups/
+
+# Arquivos gerados
+dist/
+build/
+*.log
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
+**/instance/backups/
+**/*.backup.lock
